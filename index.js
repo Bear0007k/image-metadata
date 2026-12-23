@@ -10,6 +10,8 @@ const canvas = document.createElement("canvas");
 
 const download = document.createElement("a");
 
+const format = document.getElementById("format");
+
 async function handleFile(file) {
     if (!file) return;
 
@@ -59,9 +61,9 @@ async function handleFile(file) {
             download.href = URL.createObjectURL(blob);
             download.classList.add("down");
             download.textContent = `Download`;
-            download.download = `clean-${file.name}`
+            download.download = `clean-${file.name.split(".")[0]}` + `.` + `${format.value.split("/")[1]}`;
             main.appendChild(download);
-        }, file.type);
+        }, format.value);
     }
 
 
