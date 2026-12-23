@@ -1,0 +1,116 @@
+body {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(144, 144, 144);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#main {
+    border: 2px black solid;
+    border-radius: 15px;
+
+    width: 70vw;
+
+    background-color: rgb(255, 255, 255);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    box-shadow: 5px 5px black;
+    transition: 0.3s ease-in-out background-color;
+}
+
+
+#file {
+    border: 1px solid black;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+
+    background-color: rgb(224, 224, 224);
+    margin: 10px;
+    box-shadow: 3px 3px black;
+
+    transition: 0.3s ease-in-out background-color, 0.3s ease-in-out color;
+}
+
+#file:hover {
+    background-color: rgb(52, 52, 52);
+    color: white;
+    box-shadow: 3px 3px rgb(210, 209, 209);
+}
+
+#file:active {
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);
+    box-shadow: 3px 3px rgb(255, 255, 255);
+}
+
+#selfie {
+    display: none;
+
+}
+
+.up-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 15px;
+
+    cursor: pointer;
+}
+
+.prv {
+    width: 200px;
+    margin: 10px;
+
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.6s ease-in-out width;
+}
+
+.prv:active {
+    width: 350px;
+}
+
+#meta #dtls {
+    background-color: antiquewhite;
+    white-space: pre-line;
+
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#main.dragging {
+    border: 5px dashed grey;
+    background-color: aliceblue;
+}
+
+.down {
+    border: 1px black solid;
+    padding: 10px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: black;
+    background-color: rgb(224, 224, 224);
+    margin: 10px;
+    box-shadow: 3px 3px black;
+
+    transition: 0.3s ease-in-out background-color, 0.3s ease-in-out color;
+}
+
+.down:hover {
+    color: rgb(255, 255, 255);
+    background-color: rgb(67, 67, 67);
+    box-shadow: 3px 3px rgb(145, 145, 145);
+}
+
+.down:active {
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);
+    box-shadow: 3px 3px rgb(255, 255, 255);
+}
